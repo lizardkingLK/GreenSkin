@@ -2,7 +2,7 @@
 
 All notable changes to the "greenskin" extension will be documented in this file.
 
-## [Unreleased]
+## [Released]
 
 ## [0.0.1] - 2022-08-06
 
@@ -23,3 +23,12 @@ All notable changes to the "greenskin" extension will be documented in this file
 ## [0.0.5] - 2022-08-30
 
 - Updated Logo
+
+## [0.0.8] - 2026-10-28
+
+- Set explicit high-luminance `textLink` / `textPreformat` (and related text) colors so markdown links and inline code stay readable on `#000000`
+- Fill missing HC tokens (`focusBorder`, `contrastBorder`, `editorLink.foreground`, brighter terminal blues) that previously fell back to dark navy defaults
+
+## [0.0.9] - 2026-10-28
+
+- Fix `editorLink.activeForeground` theme key; republish for Open VSX + Marketplace parity

@@ -1,5 +1,6 @@
 {
   "name": "Dark Green Skin",
+  "type": "dark",
   "colors": {
     "window.activeBorder": "#111111",
     "window.inactiveBorder": "#000000",
@@ -41,7 +42,7 @@
     "minimapGutter.modifiedBackground": "#ffa500",
     "minimapGutter.addedBackground": "#1db954",
     "minimapGutter.deletedBackground": "#ff4500",
-    "minimap.selectionHighlight": "#1db954",
+    "minimap.selectionHighlight": "#1db95481",
     "button.background": "#1db954",
     "button.foreground": "#ffffff",
     "button.hoverBackground": "#1db95475",
@@ -62,7 +63,22 @@
     "editor.selectionBackground": "#1db954",
     "editor.selectionForeground": "#ffffff",
     "editor.lineHighlightBorder": "#a0a0a0",
-    "editor.findMatchBackground": "#1db95425"
+    "editor.findMatchBackground": "#1db95425",
+    "textLink.foreground": "#7CFF9A",
+    "textLink.activeForeground": "#B8FFC9",
+    "textPreformat.foreground": "#A8FFCE",
+    "textPreformat.background": "#111111",
+    "textCodeBlock.background": "#111111",
+    "textBlockQuote.background": "#111111",
+    "textBlockQuote.border": "#1db954",
+    "textSeparator.foreground": "#1db954",
+    "focusBorder": "#1db954",
+    "contrastBorder": "#1db954",
+    "contrastActiveBorder": "#7CFF9A",
+    "descriptionForeground": "#e0e0e0",
+    "editorLink.activeForeground": "#7CFF9A",
+    "terminal.ansiBlue": "#7FDBFF",
+    "terminal.ansiBrightBlue": "#A8E6FF"
   },
   "tokenColors": [
     {
